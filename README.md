@@ -1,9 +1,4 @@
-Mantıklı bir hareket kanka. Sonuçta GitHub senin vitrinin ve oradaki kodun mimarisi, dökümantasyonu ve profesyonel duruşu, senin o konuya ne kadar hakim olduğunu gösterir. Çoğu zaman mülakatçı kodu kendi bilgisayarında derlemez, sadece yapına ve mantığına bakar.
 
-Savunma sanayii odaklı, "ağır" duran ve profesyonel bir README.md hazırlayalım.
-Proje Adı: SecureLink-ESP32
-
-Firmware-Level Hardware Accelerated AES-256 Encryption
 1. Proje Tanımı
 
 Bu proje, insansız kara/hava araçları (İHA/İKA) ile yer istasyonu arasındaki haberleşmenin güvenliğini sağlamak amacıyla geliştirilmiş, ESP32 donanım hızlandırmalı bir kriptografi katmanıdır. Yazılımsal kütüphaneler yerine doğrudan işlemci üzerindeki kripto motorunu (Hardware Accelerator) kullanarak minimum gecikme (latency) ve maksimum verimlilik hedeflenmiştir.
